@@ -1,0 +1,70 @@
+name: Relay
+options:
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    ARCHS: arm64
+    SWIFT_VERSION: 5.0
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    DEVELOPMENT_TEAM: ""
+    ENABLE_APP_SANDBOX: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    MARKETING_VERSION: 0.5.0
+    CURRENT_PROJECT_VERSION: 7
+targets:
+  RelayAskPass:
+    type: tool
+    platform: macOS
+    sources: [Sources/AskPass]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: local.relay.askpass
+  RelayService:
+    type: tool
+    platform: macOS
+    sources: [Sources/Core, Sources/Service]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: local.relay.service
+  Relay:
+    type: application
+    platform: macOS
+    sources: [Sources/Core, Sources/App, Resources]
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: local.relay.mac
+      GENERATE_INFOPLIST_FILE: YES
+      INFOPLIST_FILE: Info.plist
+      INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+      INFOPLIST_KEY_NSLocalNetworkUsageDescription: Nest Relay checks network connectivity and serves your devices.
+    dependencies:
+      - target: RelayAskPass
+        embed: false
+        link: false
+      - target: RelayService
+        embed: false
+        link: false
+    postBuildScripts:
+      - name: Embed RelayService and verified Xray
+        basedOnDependencyAnalysis: false
+        script: |
+          set -eu
+          cd "$SRCROOT"
+          ./scripts/engine.sh
+          bin="$TARGET_BUILD_DIR/$EXECUTABLE_FOLDER_PATH"
+          res="$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH"
+          mkdir -p "$bin" "$res"
+          cp "$BUILT_PRODUCTS_DIR/RelayService" "$BUILT_PRODUCTS_DIR/RelayAskPass" .cache/xray .cache/RelayAWG "$bin/"
+          codesign --force --sign - "$bin/RelayAskPass"
+          codesign --force --sign - "$bin/RelayAWG"
+          cp .cache/geoip.dat .cache/geosite.dat "$res/"
+          cp .cache/LICENSE "$res/Xray-LICENSE"
+          cp Resources/LICENSE-v2fly "$res/"
+          codesign --force --sign - "$bin/xray"
+          codesign --force --sign - "$bin/RelayService"
+schemes:
+  Relay:
+    build:
+      targets:
+        Relay: all
+        RelayService: all

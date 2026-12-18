@@ -1,0 +1,742 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02F52CE0B7B6FF8A0AD833F2 /* Backup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA347417A7062C8857A701E /* Backup.swift */; };
+		041466D2955BEB3B0A74BE5D /* ExitMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816A3BC2493BDD3E217B02C6 /* ExitMode.swift */; };
+		07359263E4671738504479EB /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C4EC1967E6FED40EB418302 /* Preferences.swift */; };
+		0886B7D91476AA2E9CAF882B /* Amnezia.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACDA97937E6E6B158EF28C1 /* Amnezia.swift */; };
+		0AB0A1AC75F62B88309B7724 /* DeployView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30AD9A400A9FFB1201F68663 /* DeployView.swift */; };
+		10962BFB74D4F8336064C0A8 /* Hysteria.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01958B04505CB938B51826EE /* Hysteria.swift */; };
+		10C385C6BA240D904AA33BAA /* ExitCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = D48F15CA0728A62ECEED461D /* ExitCheck.swift */; };
+		13CFB6C99677E4173CD4C41A /* Deployment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56388D30C54D9AB6EEAAAAE9 /* Deployment.swift */; };
+		215F78898EF9FE00D4013911 /* Relay.icns in Resources */ = {isa = PBXBuildFile; fileRef = E66AB4C25DFC4790A2620237 /* Relay.icns */; };
+		2283ADD5EE2E27B0C7C11D9C /* Regional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC228196E263BA02AE96EF7 /* Regional.swift */; };
+		2364204A672B4F27F9F3D240 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D8B3719ADBD2727B7F6E178 /* Language.swift */; };
+		2693FC627453B98587285567 /* SSH.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F43D1BDDDEBE309338C3E92 /* SSH.swift */; };
+		28F2FF43994171B03FDE4361 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D8B3719ADBD2727B7F6E178 /* Language.swift */; };
+		2A12959FD9FAAA3015485395 /* Clients.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D8EBFF2FE3DD225754ECB3 /* Clients.swift */; };
+		2DA94BA91368830EF4F5842A /* VPSMaintenance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9B47832D2EE81E36FA0B56 /* VPSMaintenance.swift */; };
+		311D783EF03C0047DE36A547 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12AE753E779DA2E7CBB23BF1 /* Diagnostics.swift */; };
+		327AB02E2991C12FC1C51397 /* Import.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D66F19EB7B5B434B2244D1B /* Import.swift */; };
+		42FF484D8EA9E3CE0C0D7F27 /* Traffic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F6E5ADAE1CA1E59E14316B /* Traffic.swift */; };
+		43CB82DA978BC9213705C089 /* Regional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC228196E263BA02AE96EF7 /* Regional.swift */; };
+		4ADD88E494BBBE2BB5E270E1 /* OFL-JetBrainsMono.txt in Resources */ = {isa = PBXBuildFile; fileRef = 00F4183FD0583DF9838BAAE1 /* OFL-JetBrainsMono.txt */; };
+		4BF20B7FD21E9740A072E69B /* RoutesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8D3DF940B5D81B36A65538F /* RoutesView.swift */; };
+		526563C8D4C95C8855FCF783 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12AE753E779DA2E7CBB23BF1 /* Diagnostics.swift */; };
+		5A8E779C618FDF5A3589F535 /* Go-Stdlib-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 95DFEF7A5C0C9222D88B8CB9 /* Go-Stdlib-LICENSE.txt */; };
+		5BADC25EFFE3EE4D7C06893D /* OFL-Manrope.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A8801DA4991FA2F7AAC8DAC /* OFL-Manrope.txt */; };
+		5C555A9FA0F95CBBA377085A /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF552280D300BD66CE4B3FAB /* main.swift */; };
+		5EBB389DB4D2A136DAE65EE7 /* Failover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701657D20BB0FF454788D5FE /* Failover.swift */; };
+		62FB863563657E54DB160AFA /* Hysteria.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01958B04505CB938B51826EE /* Hysteria.swift */; };
+		67162D1CFFA46236D33CB7E5 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B293EB1004F3D9C0E26281D7 /* main.swift */; };
+		677B9C5166FEC6859E376D7B /* Control.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AA14A6C7D6910269D3049F /* Control.swift */; };
+		77E65D7C83A38D9357E9C7C6 /* Automatic.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4722B2E3701E0A309C60317 /* Automatic.swift */; };
+		7FC9DE64A9313D8CE3BBE7C8 /* RegionalExtended.txt in Resources */ = {isa = PBXBuildFile; fileRef = 5B5FCDE70BAFF2F12FFCCBD8 /* RegionalExtended.txt */; };
+		84D9AFB87A873F5BF4F9FE5E /* Go-Licenses.txt in Resources */ = {isa = PBXBuildFile; fileRef = C40D5112D0163E7603D0350D /* Go-Licenses.txt */; };
+		91A94643BAE2B05038D904A6 /* Failover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701657D20BB0FF454788D5FE /* Failover.swift */; };
+		926E8A6BEC7B9B33A6489487 /* Deployment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56388D30C54D9AB6EEAAAAE9 /* Deployment.swift */; };
+		92CBE3C76EC4F32BE576F703 /* Automatic.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4722B2E3701E0A309C60317 /* Automatic.swift */; };
+		93F8C96FEDD285E13E1DDE6B /* ExitCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = D48F15CA0728A62ECEED461D /* ExitCheck.swift */; };
+		9E05FE8BDAB4814DAA5C1E1D /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC989923AE3CC2A4E8111C18 /* Model.swift */; };
+		A1D3BD789C36AB9F3FAB6233 /* AWGBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF16C5DE6A42749DFEDA72A /* AWGBridge.swift */; };
+		A926F1903AD292BA4187F3C8 /* SSH.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F43D1BDDDEBE309338C3E92 /* SSH.swift */; };
+		A9A8D56F58546665DA4BE26B /* Control.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AA14A6C7D6910269D3049F /* Control.swift */; };
+		B3A880C5776673555A20F25E /* Manrope-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C64C6F3CE0D32208352D231D /* Manrope-Variable.ttf */; };
+		B3CBBD73EEA4E31754FD5F73 /* Traffic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F6E5ADAE1CA1E59E14316B /* Traffic.swift */; };
+		B63362FC4D6AC8B8B67A80D0 /* RelayApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74E8C2EA57140CE23DB419AB /* RelayApp.swift */; };
+		BDE48B5621A4BB2E082298F5 /* Backup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EA347417A7062C8857A701E /* Backup.swift */; };
+		BF457EDA0551B8415C7FA93E /* Amnezia.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACDA97937E6E6B158EF28C1 /* Amnezia.swift */; };
+		C5E103C6E712FFD4330D6883 /* JetBrainsMono-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 46F96FFE14670B56C1CC9FAA /* JetBrainsMono-Variable.ttf */; };
+		C6173E51476BA6B08AA9032B /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DCAC48FFC765AF39B87AD70 /* Design.swift */; };
+		C9B57439DCFC87CD730B7583 /* TrafficView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC3F353A0F552570BC242A60 /* TrafficView.swift */; };
+		CC08E33586BFFBB8874EAD00 /* RoutePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B64206665E6C9CB9D46F05F /* RoutePreview.swift */; };
+		CD3C2F9B55784EDF877C83E8 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC989923AE3CC2A4E8111C18 /* Model.swift */; };
+		D215D1F7472C9C05DD325F51 /* Nodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 109ED4468BA8B6819D27F40F /* Nodes.swift */; };
+		D3C28900F8CEC3A5A2DF0B59 /* RegionalBasic.txt in Resources */ = {isa = PBXBuildFile; fileRef = 05283BB04CB4C42AA16EA98B /* RegionalBasic.txt */; };
+		DD18E54C9DD33D8D0EBF1F2C /* Overview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ADE1544D3201EB9AFD3C32E /* Overview.swift */; };
+		DF29DE044B342D0BA7B9AC1A /* AWGBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF16C5DE6A42749DFEDA72A /* AWGBridge.swift */; };
+		DFB2FF8709B47157D2368C18 /* RoutePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B64206665E6C9CB9D46F05F /* RoutePreview.swift */; };
+		E72F6517C050AFBBA50B89DB /* Import.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D66F19EB7B5B434B2244D1B /* Import.swift */; };
+		EB3AA490FABC313C3FE1A63B /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 833C9A2E0F45DD6A53540FAD /* Config.swift */; };
+		EDEE904BFE82410A8E017277 /* VPSMaintenance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9B47832D2EE81E36FA0B56 /* VPSMaintenance.swift */; };
+		F23ED75AD08BBCFA436174AD /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 833C9A2E0F45DD6A53540FAD /* Config.swift */; };
+		FA5BC35E86B02EE16BF8D0B9 /* RegionalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED4BA0F6F4C3890E7559C31 /* RegionalView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1EC13070E9D1EDCC77C4F01B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00400E7BA46B4893DB3DAE46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3F570E67199EF5E2C0156A4E;
+			remoteInfo = RelayAskPass;
+		};
+		581AED7B145588946958B559 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 00400E7BA46B4893DB3DAE46 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 11A5F7C4BB0DAD8E785B99D3;
+			remoteInfo = RelayService;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00F4183FD0583DF9838BAAE1 /* OFL-JetBrainsMono.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-JetBrainsMono.txt"; sourceTree = "<group>"; };
+		01958B04505CB938B51826EE /* Hysteria.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hysteria.swift; sourceTree = "<group>"; };
+		05283BB04CB4C42AA16EA98B /* RegionalBasic.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = RegionalBasic.txt; sourceTree = "<group>"; };
+		0B5DC9E660F4B9E810DBD6B3 /* RelayService */ = {isa = PBXFileReference; includeInIndex = 0; path = RelayService; sourceTree = BUILT_PRODUCTS_DIR; };
+		109ED4468BA8B6819D27F40F /* Nodes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nodes.swift; sourceTree = "<group>"; };
+		12AE753E779DA2E7CBB23BF1 /* Diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
+		2D8B3719ADBD2727B7F6E178 /* Language.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
+		2DCAC48FFC765AF39B87AD70 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
+		30AD9A400A9FFB1201F68663 /* DeployView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeployView.swift; sourceTree = "<group>"; };
+		3A9B47832D2EE81E36FA0B56 /* VPSMaintenance.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VPSMaintenance.swift; sourceTree = "<group>"; };
+		3C4EC1967E6FED40EB418302 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Preferences.swift; sourceTree = "<group>"; };
+		3C8B10EC87DF7E2A6DAA84EE /* RelayAskPass */ = {isa = PBXFileReference; includeInIndex = 0; path = RelayAskPass; sourceTree = BUILT_PRODUCTS_DIR; };
+		3DC228196E263BA02AE96EF7 /* Regional.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Regional.swift; sourceTree = "<group>"; };
+		3F43D1BDDDEBE309338C3E92 /* SSH.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SSH.swift; sourceTree = "<group>"; };
+		46F96FFE14670B56C1CC9FAA /* JetBrainsMono-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "JetBrainsMono-Variable.ttf"; sourceTree = "<group>"; };
+		56388D30C54D9AB6EEAAAAE9 /* Deployment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Deployment.swift; sourceTree = "<group>"; };
+		58F6E5ADAE1CA1E59E14316B /* Traffic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Traffic.swift; sourceTree = "<group>"; };
+		5B5FCDE70BAFF2F12FFCCBD8 /* RegionalExtended.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = RegionalExtended.txt; sourceTree = "<group>"; };
+		5EA347417A7062C8857A701E /* Backup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backup.swift; sourceTree = "<group>"; };
+		701657D20BB0FF454788D5FE /* Failover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Failover.swift; sourceTree = "<group>"; };
+		74E8C2EA57140CE23DB419AB /* RelayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayApp.swift; sourceTree = "<group>"; };
+		7A8801DA4991FA2F7AAC8DAC /* OFL-Manrope.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Manrope.txt"; sourceTree = "<group>"; };
+		7D66F19EB7B5B434B2244D1B /* Import.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Import.swift; sourceTree = "<group>"; };
+		816A3BC2493BDD3E217B02C6 /* ExitMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExitMode.swift; sourceTree = "<group>"; };
+		833C9A2E0F45DD6A53540FAD /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
+		95DFEF7A5C0C9222D88B8CB9 /* Go-Stdlib-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Go-Stdlib-LICENSE.txt"; sourceTree = "<group>"; };
+		9ADE1544D3201EB9AFD3C32E /* Overview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Overview.swift; sourceTree = "<group>"; };
+		9B64206665E6C9CB9D46F05F /* RoutePreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePreview.swift; sourceTree = "<group>"; };
+		9ED4BA0F6F4C3890E7559C31 /* RegionalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionalView.swift; sourceTree = "<group>"; };
+		A4722B2E3701E0A309C60317 /* Automatic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Automatic.swift; sourceTree = "<group>"; };
+		A8D3DF940B5D81B36A65538F /* RoutesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutesView.swift; sourceTree = "<group>"; };
+		B2640FB004F58617990C7498 /* Relay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Relay.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B293EB1004F3D9C0E26281D7 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		C0D8EBFF2FE3DD225754ECB3 /* Clients.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clients.swift; sourceTree = "<group>"; };
+		C40D5112D0163E7603D0350D /* Go-Licenses.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Go-Licenses.txt"; sourceTree = "<group>"; };
+		C64C6F3CE0D32208352D231D /* Manrope-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Variable.ttf"; sourceTree = "<group>"; };
+		D48F15CA0728A62ECEED461D /* ExitCheck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExitCheck.swift; sourceTree = "<group>"; };
+		DC989923AE3CC2A4E8111C18 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
+		E359D4EB9E6DC8CC7DA96EFA /* LICENSE-v2fly */ = {isa = PBXFileReference; path = "LICENSE-v2fly"; sourceTree = "<group>"; };
+		E66AB4C25DFC4790A2620237 /* Relay.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = Relay.icns; sourceTree = "<group>"; };
+		EACDA97937E6E6B158EF28C1 /* Amnezia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Amnezia.swift; sourceTree = "<group>"; };
+		EDF16C5DE6A42749DFEDA72A /* AWGBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AWGBridge.swift; sourceTree = "<group>"; };
+		EF552280D300BD66CE4B3FAB /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		F5AA14A6C7D6910269D3049F /* Control.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Control.swift; sourceTree = "<group>"; };
+		FC3F353A0F552570BC242A60 /* TrafficView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrafficView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		16F7D75EFEEEBA374A8B67F8 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				27E839EB51F68026A3DEBB3A /* App */,
+				DBBAA206F77EA99169417985 /* AskPass */,
+				4EB0C005421815B31C1C8953 /* Core */,
+				2F046FD470CA26CA73F83407 /* Service */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		27E839EB51F68026A3DEBB3A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C0D8EBFF2FE3DD225754ECB3 /* Clients.swift */,
+				30AD9A400A9FFB1201F68663 /* DeployView.swift */,
+				2DCAC48FFC765AF39B87AD70 /* Design.swift */,
+				816A3BC2493BDD3E217B02C6 /* ExitMode.swift */,
+				109ED4468BA8B6819D27F40F /* Nodes.swift */,
+				9ADE1544D3201EB9AFD3C32E /* Overview.swift */,
+				3C4EC1967E6FED40EB418302 /* Preferences.swift */,
+				9ED4BA0F6F4C3890E7559C31 /* RegionalView.swift */,
+				74E8C2EA57140CE23DB419AB /* RelayApp.swift */,
+				A8D3DF940B5D81B36A65538F /* RoutesView.swift */,
+				FC3F353A0F552570BC242A60 /* TrafficView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		2F046FD470CA26CA73F83407 /* Service */ = {
+			isa = PBXGroup;
+			children = (
+				EF552280D300BD66CE4B3FAB /* main.swift */,
+			);
+			path = Service;
+			sourceTree = "<group>";
+		};
+		4EB0C005421815B31C1C8953 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				EACDA97937E6E6B158EF28C1 /* Amnezia.swift */,
+				A4722B2E3701E0A309C60317 /* Automatic.swift */,
+				EDF16C5DE6A42749DFEDA72A /* AWGBridge.swift */,
+				5EA347417A7062C8857A701E /* Backup.swift */,
+				833C9A2E0F45DD6A53540FAD /* Config.swift */,
+				F5AA14A6C7D6910269D3049F /* Control.swift */,
+				56388D30C54D9AB6EEAAAAE9 /* Deployment.swift */,
+				12AE753E779DA2E7CBB23BF1 /* Diagnostics.swift */,
+				D48F15CA0728A62ECEED461D /* ExitCheck.swift */,
+				701657D20BB0FF454788D5FE /* Failover.swift */,
+				01958B04505CB938B51826EE /* Hysteria.swift */,
+				7D66F19EB7B5B434B2244D1B /* Import.swift */,
+				2D8B3719ADBD2727B7F6E178 /* Language.swift */,
+				DC989923AE3CC2A4E8111C18 /* Model.swift */,
+				3DC228196E263BA02AE96EF7 /* Regional.swift */,
+				9B64206665E6C9CB9D46F05F /* RoutePreview.swift */,
+				3F43D1BDDDEBE309338C3E92 /* SSH.swift */,
+				58F6E5ADAE1CA1E59E14316B /* Traffic.swift */,
+				3A9B47832D2EE81E36FA0B56 /* VPSMaintenance.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		8108792C7BDAA099F962E116 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B2640FB004F58617990C7498 /* Relay.app */,
+				3C8B10EC87DF7E2A6DAA84EE /* RelayAskPass */,
+				0B5DC9E660F4B9E810DBD6B3 /* RelayService */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		8CAFB462F8FCECC6849ACED4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				C40D5112D0163E7603D0350D /* Go-Licenses.txt */,
+				95DFEF7A5C0C9222D88B8CB9 /* Go-Stdlib-LICENSE.txt */,
+				46F96FFE14670B56C1CC9FAA /* JetBrainsMono-Variable.ttf */,
+				E359D4EB9E6DC8CC7DA96EFA /* LICENSE-v2fly */,
+				C64C6F3CE0D32208352D231D /* Manrope-Variable.ttf */,
+				00F4183FD0583DF9838BAAE1 /* OFL-JetBrainsMono.txt */,
+				7A8801DA4991FA2F7AAC8DAC /* OFL-Manrope.txt */,
+				05283BB04CB4C42AA16EA98B /* RegionalBasic.txt */,
+				5B5FCDE70BAFF2F12FFCCBD8 /* RegionalExtended.txt */,
+				E66AB4C25DFC4790A2620237 /* Relay.icns */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		DBBAA206F77EA99169417985 /* AskPass */ = {
+			isa = PBXGroup;
+			children = (
+				B293EB1004F3D9C0E26281D7 /* main.swift */,
+			);
+			path = AskPass;
+			sourceTree = "<group>";
+		};
+		DC658091D1A7F7FB428FB8C2 = {
+			isa = PBXGroup;
+			children = (
+				8CAFB462F8FCECC6849ACED4 /* Resources */,
+				16F7D75EFEEEBA374A8B67F8 /* Sources */,
+				8108792C7BDAA099F962E116 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		00CC2921912F47FC3C6615F8 /* Relay */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 123F6CBD015F52CA68038BCE /* Build configuration list for PBXNativeTarget "Relay" */;
+			buildPhases = (
+				EC79C452CC5E84280E112945 /* Sources */,
+				B2BD664DAF308B86A7FDF1AC /* Resources */,
+				A5EAAEF9D77EF45D5A79E816 /* Embed RelayService and verified Xray */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D17998B979D1D23AEC64C5A4 /* PBXTargetDependency */,
+				823C83070AFE91F68DFB95B4 /* PBXTargetDependency */,
+			);
+			name = Relay;
+			packageProductDependencies = (
+			);
+			productName = Relay;
+			productReference = B2640FB004F58617990C7498 /* Relay.app */;
+			productType = "com.apple.product-type.application";
+		};
+		11A5F7C4BB0DAD8E785B99D3 /* RelayService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C0B9D0993312A16D482D067 /* Build configuration list for PBXNativeTarget "RelayService" */;
+			buildPhases = (
+				AE14EF84713AF4C6E663D905 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RelayService;
+			packageProductDependencies = (
+			);
+			productName = RelayService;
+			productReference = 0B5DC9E660F4B9E810DBD6B3 /* RelayService */;
+			productType = "com.apple.product-type.tool";
+		};
+		3F570E67199EF5E2C0156A4E /* RelayAskPass */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25CBE694F4BC3CBFA3E96BC0 /* Build configuration list for PBXNativeTarget "RelayAskPass" */;
+			buildPhases = (
+				D847CD6E07C8A2F2D7DD3511 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RelayAskPass;
+			packageProductDependencies = (
+			);
+			productName = RelayAskPass;
+			productReference = 3C8B10EC87DF7E2A6DAA84EE /* RelayAskPass */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		00400E7BA46B4893DB3DAE46 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					00CC2921912F47FC3C6615F8 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					11A5F7C4BB0DAD8E785B99D3 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+					3F570E67199EF5E2C0156A4E = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = CAE7F6E0ECA548A1858A3109 /* Build configuration list for PBXProject "Relay" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = DC658091D1A7F7FB428FB8C2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8108792C7BDAA099F962E116 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3F570E67199EF5E2C0156A4E /* RelayAskPass */,
+				11A5F7C4BB0DAD8E785B99D3 /* RelayService */,
+				00CC2921912F47FC3C6615F8 /* Relay */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B2BD664DAF308B86A7FDF1AC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84D9AFB87A873F5BF4F9FE5E /* Go-Licenses.txt in Resources */,
+				5A8E779C618FDF5A3589F535 /* Go-Stdlib-LICENSE.txt in Resources */,
+				C5E103C6E712FFD4330D6883 /* JetBrainsMono-Variable.ttf in Resources */,
+				B3A880C5776673555A20F25E /* Manrope-Variable.ttf in Resources */,
+				4ADD88E494BBBE2BB5E270E1 /* OFL-JetBrainsMono.txt in Resources */,
+				5BADC25EFFE3EE4D7C06893D /* OFL-Manrope.txt in Resources */,
+				D3C28900F8CEC3A5A2DF0B59 /* RegionalBasic.txt in Resources */,
+				7FC9DE64A9313D8CE3BBE7C8 /* RegionalExtended.txt in Resources */,
+				215F78898EF9FE00D4013911 /* Relay.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		A5EAAEF9D77EF45D5A79E816 /* Embed RelayService and verified Xray */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Embed RelayService and verified Xray";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -eu\ncd \"$SRCROOT\"\n./scripts/engine.sh\nbin=\"$TARGET_BUILD_DIR/$EXECUTABLE_FOLDER_PATH\"\nres=\"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH\"\nmkdir -p \"$bin\" \"$res\"\ncp \"$BUILT_PRODUCTS_DIR/RelayService\" \"$BUILT_PRODUCTS_DIR/RelayAskPass\" .cache/xray .cache/RelayAWG \"$bin/\"\ncodesign --force --sign - \"$bin/RelayAskPass\"\ncodesign --force --sign - \"$bin/RelayAWG\"\ncp .cache/geoip.dat .cache/geosite.dat \"$res/\"\ncp .cache/LICENSE \"$res/Xray-LICENSE\"\ncp Resources/LICENSE-v2fly \"$res/\"\ncodesign --force --sign - \"$bin/xray\"\ncodesign --force --sign - \"$bin/RelayService\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AE14EF84713AF4C6E663D905 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF29DE044B342D0BA7B9AC1A /* AWGBridge.swift in Sources */,
+				0886B7D91476AA2E9CAF882B /* Amnezia.swift in Sources */,
+				92CBE3C76EC4F32BE576F703 /* Automatic.swift in Sources */,
+				BDE48B5621A4BB2E082298F5 /* Backup.swift in Sources */,
+				EB3AA490FABC313C3FE1A63B /* Config.swift in Sources */,
+				677B9C5166FEC6859E376D7B /* Control.swift in Sources */,
+				926E8A6BEC7B9B33A6489487 /* Deployment.swift in Sources */,
+				311D783EF03C0047DE36A547 /* Diagnostics.swift in Sources */,
+				93F8C96FEDD285E13E1DDE6B /* ExitCheck.swift in Sources */,
+				91A94643BAE2B05038D904A6 /* Failover.swift in Sources */,
+				10962BFB74D4F8336064C0A8 /* Hysteria.swift in Sources */,
+				327AB02E2991C12FC1C51397 /* Import.swift in Sources */,
+				28F2FF43994171B03FDE4361 /* Language.swift in Sources */,
+				CD3C2F9B55784EDF877C83E8 /* Model.swift in Sources */,
+				43CB82DA978BC9213705C089 /* Regional.swift in Sources */,
+				DFB2FF8709B47157D2368C18 /* RoutePreview.swift in Sources */,
+				2693FC627453B98587285567 /* SSH.swift in Sources */,
+				B3CBBD73EEA4E31754FD5F73 /* Traffic.swift in Sources */,
+				2DA94BA91368830EF4F5842A /* VPSMaintenance.swift in Sources */,
+				5C555A9FA0F95CBBA377085A /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D847CD6E07C8A2F2D7DD3511 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67162D1CFFA46236D33CB7E5 /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EC79C452CC5E84280E112945 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1D3BD789C36AB9F3FAB6233 /* AWGBridge.swift in Sources */,
+				BF457EDA0551B8415C7FA93E /* Amnezia.swift in Sources */,
+				77E65D7C83A38D9357E9C7C6 /* Automatic.swift in Sources */,
+				02F52CE0B7B6FF8A0AD833F2 /* Backup.swift in Sources */,
+				2A12959FD9FAAA3015485395 /* Clients.swift in Sources */,
+				F23ED75AD08BBCFA436174AD /* Config.swift in Sources */,
+				A9A8D56F58546665DA4BE26B /* Control.swift in Sources */,
+				0AB0A1AC75F62B88309B7724 /* DeployView.swift in Sources */,
+				13CFB6C99677E4173CD4C41A /* Deployment.swift in Sources */,
+				C6173E51476BA6B08AA9032B /* Design.swift in Sources */,
+				526563C8D4C95C8855FCF783 /* Diagnostics.swift in Sources */,
+				10C385C6BA240D904AA33BAA /* ExitCheck.swift in Sources */,
+				041466D2955BEB3B0A74BE5D /* ExitMode.swift in Sources */,
+				5EBB389DB4D2A136DAE65EE7 /* Failover.swift in Sources */,
+				62FB863563657E54DB160AFA /* Hysteria.swift in Sources */,
+				E72F6517C050AFBBA50B89DB /* Import.swift in Sources */,
+				2364204A672B4F27F9F3D240 /* Language.swift in Sources */,
+				9E05FE8BDAB4814DAA5C1E1D /* Model.swift in Sources */,
+				D215D1F7472C9C05DD325F51 /* Nodes.swift in Sources */,
+				DD18E54C9DD33D8D0EBF1F2C /* Overview.swift in Sources */,
+				07359263E4671738504479EB /* Preferences.swift in Sources */,
+				2283ADD5EE2E27B0C7C11D9C /* Regional.swift in Sources */,
+				FA5BC35E86B02EE16BF8D0B9 /* RegionalView.swift in Sources */,
+				B63362FC4D6AC8B8B67A80D0 /* RelayApp.swift in Sources */,
+				CC08E33586BFFBB8874EAD00 /* RoutePreview.swift in Sources */,
+				4BF20B7FD21E9740A072E69B /* RoutesView.swift in Sources */,
+				A926F1903AD292BA4187F3C8 /* SSH.swift in Sources */,
+				42FF484D8EA9E3CE0C0D7F27 /* Traffic.swift in Sources */,
+				C9B57439DCFC87CD730B7583 /* TrafficView.swift in Sources */,
+				EDEE904BFE82410A8E017277 /* VPSMaintenance.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		823C83070AFE91F68DFB95B4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 11A5F7C4BB0DAD8E785B99D3 /* RelayService */;
+			targetProxy = 581AED7B145588946958B559 /* PBXContainerItemProxy */;
+		};
+		D17998B979D1D23AEC64C5A4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3F570E67199EF5E2C0156A4E /* RelayAskPass */;
+			targetProxy = 1EC13070E9D1EDCC77C4F01B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2081E5984332363D157E9BAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.5.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		39D9F731BC98F520D629D30E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.relay.service;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		71F4EFF4B9550541A79E6FCC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 0.5.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7A3C34CDB62EF645715C39BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.relay.askpass;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		7CB4F2CB7DAEE9752ED1E360 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Nest Relay checks network connectivity and serves your devices.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.relay.mac;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C019BD43EF8F1CAAA18C5495 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.relay.askpass;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		ED258776638EA849AAA69C87 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.relay.service;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F3D9B9C587F1507CA874D0DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Nest Relay checks network connectivity and serves your devices.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = local.relay.mac;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		123F6CBD015F52CA68038BCE /* Build configuration list for PBXNativeTarget "Relay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CB4F2CB7DAEE9752ED1E360 /* Debug */,
+				F3D9B9C587F1507CA874D0DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		25CBE694F4BC3CBFA3E96BC0 /* Build configuration list for PBXNativeTarget "RelayAskPass" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C019BD43EF8F1CAAA18C5495 /* Debug */,
+				7A3C34CDB62EF645715C39BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6C0B9D0993312A16D482D067 /* Build configuration list for PBXNativeTarget "RelayService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED258776638EA849AAA69C87 /* Debug */,
+				39D9F731BC98F520D629D30E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CAE7F6E0ECA548A1858A3109 /* Build configuration list for PBXProject "Relay" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2081E5984332363D157E9BAF /* Debug */,
+				71F4EFF4B9550541A79E6FCC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 00400E7BA46B4893DB3DAE46 /* Project object */;
+}

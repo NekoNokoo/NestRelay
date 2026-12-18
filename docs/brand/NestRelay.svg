@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>Nest Relay</title>
+  <defs>
+    <linearGradient id="graphite" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#292928"/>
+      <stop offset="1" stop-color="#111112"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#graphite)" stroke="#3d3d3c" stroke-width="2"
+    d="M512 101 H653 C748 101 795 101 843 130 C862 141 883 162 894 181 C923 229 923 276 923 371
+       V653 C923 748 923 795 894 843 C883 862 862 883 843 894 C795 923 748 923 653 923
+       H371 C276 923 229 923 181 894 C162 883 141 862 130 843 C101 795 101 748 101 653
+       V371 C101 276 101 229 130 181 C141 162 162 141 181 130 C229 101 276 101 371 101 Z"/>
+  <g id="nest-relay" fill="none" stroke="#f8f5ec" stroke-linecap="round" stroke-linejoin="round">
+    <polyline stroke-width="88" points="224,436 512,256 800,436"/>
+    <polyline stroke-width="88" points="320,768 320,376 704,768 704,376"/>
+    <circle cx="704" cy="228" r="54" fill="#4ade80" stroke="none"/>
+  </g>
+</svg>

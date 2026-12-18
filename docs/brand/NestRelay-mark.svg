@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="160 141 704 704">
+  <title>Nest Relay</title>
+  <g id="nest-relay" fill="none" stroke="#f8f5ec" stroke-linecap="round" stroke-linejoin="round">
+    <polyline stroke-width="88" points="224,436 512,256 800,436"/>
+    <polyline stroke-width="88" points="320,768 320,376 704,768 704,376"/>
+    <circle cx="704" cy="228" r="54" fill="#4ade80" stroke="none"/>
+  </g>
+</svg>

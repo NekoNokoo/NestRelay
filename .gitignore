@@ -1,0 +1,21 @@
+.serena/
+.cache/
+.build/
+build/
+.DS_Store
+xcuserdata/
+*.xcuserstate
+
+# Local profiles, credentials, exports and diagnostics
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.backup
+*.sqlite*
+*.log
+gateway.json
+deployment.json
+runtime.json
+stopped.json
