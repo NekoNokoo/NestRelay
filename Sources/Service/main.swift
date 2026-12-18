@@ -19,6 +19,7 @@ let lock = open(
 guard lock >= 0, flock(lock, LOCK_EX | LOCK_NB) == 0 else { exit(EXIT_FAILURE) }
 
 let service = Supervisor(store: store, engine: Control.engine)
+let mobile = MobileController(store: store)
 var poller: TrafficPoller?
 var nextPoll = Date.distantPast
 var nextCheck = Date.distantPast
@@ -54,6 +55,7 @@ func updatePower(_ gateway: Gateway) {
 
 func tick() {
   service.step()
+  mobile.tick(service)
   guard let gateway = service.gateway else { return }
   if gateway != previous || store.state?.accepted != lastAccepted {
     lastAccepted = store.state?.accepted

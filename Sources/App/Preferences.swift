@@ -128,7 +128,7 @@ struct Preferences: View {
 
   private var about: some View {
     let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String
-    return Panel("Nest Relay \(version ?? "0.5.0") · arm64", "info.circle") {
+    return Panel("Nest Relay \(version ?? "0.6.0") · arm64", "info.circle") {
       HStack(spacing: 16) {
         Text("Xray-core 26.11.9 · MPL 2.0").font(DS.mono)
         Spacer()

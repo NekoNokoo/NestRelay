@@ -32,7 +32,8 @@ extension Node {
 }
 
 extension Gateway {
-  func config(root: URL? = nil, bridges: [UUID: AWGBridge] = [:]) throws -> Data {
+  func config(root: URL? = nil, bridges: [UUID: AWGBridge] = [:],
+              probe: ExitCheck.Proxy? = nil) throws -> Data {
     try require(
       !clients.isEmpty && ["127.0.0.1", "0.0.0.0", "::"].contains(listen)
         && (1...65535).contains(targetPort),
@@ -132,6 +133,21 @@ extension Gateway {
       local[c.id] = tag
     }
     var routing = [JSON]()
+    // A phone-initiated manual switch must reach its target via this engine.
+    // Never allow user rules or a direct exception to answer this probe.
+    if let probe {
+      guard available.contains(route), !ports.contains(probe.port) else { throw POSIXError(.EINVAL) }
+      let account = ["user": probe.user, "pass": probe.password]
+      entries.append([
+        "tag": "exit-check", "listen": "127.0.0.1", "port": probe.port, "protocol": "socks",
+        "settings": ["auth": "password", "accounts": [account], "udp": false] as JSON,
+      ])
+      routing.append([
+        "type": "field", "inboundTag": ["exit-check"], "domain": ["full:api64.ipify.org"],
+        "port": "443", "network": "tcp", "outboundTag": route,
+      ])
+      routing.append(["type": "field", "inboundTag": ["exit-check"], "outboundTag": "block"])
+    }
     for rule in rules {
       var json = try rule.json(clients: clients)
       routing.append(json)

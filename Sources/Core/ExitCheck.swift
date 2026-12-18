@@ -29,26 +29,30 @@ enum ExitCheck {
     throws -> String
   {
     try withProxy(profile: node, engine: engine, deployment: deployment, existing: existing) {
-      proxy in
-      let output = Pipe()
-      // No curlrc, environment proxies, redirects or local resolution of the destination.
-      let args = [
-        "-q", "--silent", "--fail", "--proto", "=https", "--noproxy", "",
-        "--connect-timeout", "6", "--max-time", "10", "--max-filesize", "64",
-        "--proxy", "socks5h://127.0.0.1:\(proxy.port)", "--config", "-",
-        "https://api64.ipify.org/",
-      ]
-      let input = Data("proxy-user = \"\(proxy.user):\(proxy.password)\"\n".utf8)
-      let curl = try start(URL(fileURLWithPath: "/usr/bin/curl"), args, input, output: output)
-      defer { stop(curl) }
-      let deadline = DispatchTime.now() + 11
-      while curl.isRunning && DispatchTime.now() < deadline { usleep(25_000) }
-      guard !curl.isRunning, curl.terminationStatus == 0,
-        let data = try output.fileHandleForReading.read(upToCount: 65), data.count <= 64,
-        let address = Diagnostics.parseAddress(String(decoding: data, as: UTF8.self))
-      else { throw failure }
-      return address
+      try request($0)
     }
+  }
+
+  static func request(_ proxy: Proxy, seconds: Double = 11) throws -> String {
+    guard seconds > 0 else { throw failure }
+    let output = Pipe()
+    // No curlrc, environment proxies, redirects or local resolution of the destination.
+    let args = [
+      "-q", "--silent", "--fail", "--proto", "=https", "--noproxy", "",
+      "--connect-timeout", "6", "--max-time", "10", "--max-filesize", "64",
+      "--proxy", "socks5h://127.0.0.1:\(proxy.port)", "--config", "-",
+      "https://api64.ipify.org/",
+    ]
+    let input = Data("proxy-user = \"\(proxy.user):\(proxy.password)\"\n".utf8)
+    let curl = try start(URL(fileURLWithPath: "/usr/bin/curl"), args, input, output: output)
+    defer { stop(curl) }
+    let deadline = DispatchTime.now() + min(11, seconds)
+    while curl.isRunning && DispatchTime.now() < deadline { usleep(25_000) }
+    guard !curl.isRunning, curl.terminationStatus == 0,
+      let data = try output.fileHandleForReading.read(upToCount: 65), data.count <= 64,
+      let address = Diagnostics.parseAddress(String(decoding: data, as: UTF8.self))
+    else { throw failure }
+    return address
   }
 
   struct Proxy {
@@ -117,7 +121,7 @@ enum ExitCheck {
     return false
   }
 
-  private static func temporaryPort() throws -> Int {
+  static func temporaryPort() throws -> Int {
     let fd = socket(AF_INET, SOCK_STREAM, 0)
     guard fd >= 0 else { throw failure }
     defer { close(fd) }

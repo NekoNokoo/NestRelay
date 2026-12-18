@@ -3,21 +3,21 @@ import SwiftUI
 import UserNotifications
 
 enum Page: Int, CaseIterable, Identifiable {
-  case overview, routes, nodes, clients, traffic, diagnostics, logs, settings
+  case overview, routes, nodes, clients, traffic, diagnostics, logs, settings, mobile
   var id: Int { rawValue }
   var title: String {
     [
       tr("Обзор", "Overview"), tr("Маршруты", "Routes"), tr("Узлы", "Nodes"),
       tr("Клиенты", "Clients"),
       tr("Трафик", "Traffic"), tr("Диагностика", "Diagnostics"), tr("Журнал", "Logs"),
-      tr("Настройки", "Settings"),
+      tr("Настройки", "Settings"), tr("Управление с телефона", "Phone access"),
     ][id]
   }
   var symbol: String {
     [
       "rectangle.grid.2x2", "point.3.connected.trianglepath.dotted", "server.rack",
       "laptopcomputer.and.iphone",
-      "chart.xyaxis.line", "waveform.path.ecg", "list.bullet.rectangle", "gearshape",
+      "chart.xyaxis.line", "waveform.path.ecg", "list.bullet.rectangle", "gearshape", "iphone",
     ][id]
   }
 }
@@ -63,7 +63,19 @@ func bytes(_ value: Int64) -> String {
       diagnose(false)
     } catch { issue = displayError(error) }
   }
+  private var notifiedChange: Gateway?
   func refresh() {
+    if ready, !busy, let current = try? Control.load(), current != saved {
+      if !dirty {
+        saved = current
+        draft = current
+        notifiedChange = nil
+      } else if notifiedChange != current {
+        notifiedChange = current
+        issue = tr("Маршрут изменён с другого устройства. Черновик сохранён. Сбросьте его, чтобы загрузить актуальные настройки.",
+                   "Another device changed the route. Your draft is intact. Discard it to reload current settings.")
+      }
+    }
     let was = running
     let last = active
     let newStatus = Control.status()
@@ -148,9 +160,10 @@ func bytes(_ value: Int64) -> String {
 
   func apply() {
     let value = draft
+    let expected = saved
     perform({
       _ = try value.config()
-      try Control.apply(value)
+      try Control.apply(value, expected: expected)
     }) {
       VPSRequest.acknowledge(value)
       self.saved = value
@@ -289,11 +302,12 @@ struct Shell: View {
       )
       HStack(spacing: 0) {
         VStack(spacing: 6) {
-          ForEach(Page.allCases) { page in
-            if page == .settings { Spacer(minLength: 12) }
+          ForEach(Page.allCases.filter { $0 != .settings }) { page in
+            if page == .mobile { Spacer(minLength: 12) }
             RailButton(page: page, selected: current == page) { model.page = page }
               .padding(.top, [.routes, .traffic].contains(page) ? 12 : 0)
           }
+          RailButton(page: .settings, selected: current == .settings) { model.page = .settings }
         }.padding(.vertical, 12).frame(width: 50)
         // Keep the outer controls sized by the window even if a document is very large.
         GeometryReader { area in
@@ -384,6 +398,8 @@ struct Shell: View {
     case .routes: RoutesView(gateway: $model.draft)
     case .traffic: TrafficView(gateway: model.saved ?? model.draft)
     case .diagnostics: DiagnosticsView()
+    case .mobile:
+      ScrollView { MobileSettings().font(DS.body) }
     case .settings: Preferences()
     case .logs: EventsView()
     }

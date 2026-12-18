@@ -182,9 +182,12 @@ enum Control {
     }
   }
 
-  static func apply(_ gateway: Gateway) throws {
+  static func apply(_ gateway: Gateway, expected: Gateway?) throws {
     try store.prepare()
     try store.withLock {
+      guard try store.load() == expected else {
+        throw ServiceError("Маршрут изменён. Проверьте черновик.", "Route changed. Review your draft.")
+      }
       let existed = FileManager.default.fileExists(atPath: plist.path)
       do {
         try register()
@@ -308,7 +311,7 @@ final class Supervisor {
 
   private var config: URL { store.root.appendingPathComponent("runtime.json") }
 
-  private func validate(_ gateway: Gateway) throws -> [UUID: AWGBridge] {
+  private func validate(_ gateway: Gateway, probe: ExitCheck.Proxy? = nil) throws -> [UUID: AWGBridge] {
     let used = Set([gateway.route] + gateway.clients.map(\.route) + gateway.rules.map(\.action))
     var pending: [UUID: AWGBridge] = [:]
     for node in gateway.nodes where used.contains(node.tag) {
@@ -316,7 +319,7 @@ final class Supervisor {
       try node.validate()
       pending[node.id] = try AWGBridge(profile: profile, engine: engine)
     }
-    try ServiceStore.write(gateway.config(root: store.root, bridges: pending), to: config)
+    try ServiceStore.write(gateway.config(root: store.root, bridges: pending, probe: probe), to: config)
     let test = try EngineChild(engine: engine, configuration: config, test: true)
     guard test.wait(seconds: 4) else { throw POSIXError(.EINVAL) }
     return pending
@@ -356,13 +359,13 @@ final class Supervisor {
 
   // Keep the old engine until candidate validation succeeds. Commit only after binding.
   @discardableResult
-  func replace(with candidate: Gateway, persist: Bool = false) -> Bool {
+  func replace(with candidate: Gateway, persist: Bool = false, probe: ExitCheck.Proxy? = nil) -> Bool {
     defer { unlink(config.path) }
     do {
       guard !persist || candidate.automatic == nil || candidate.route == "block" else {
         throw POSIXError(.EINVAL)
       }
-      let pending = try validate(candidate)
+      let pending = try validate(candidate, probe: probe)
       stopEngine()
       try start(with: pending)
       if persist {
@@ -394,6 +397,51 @@ final class Supervisor {
       retry = .distantPast
       restartIfNeeded()
       return false
+    }
+  }
+
+  func mobileSwitch(_ next: Gateway, deadline: Date, authorized: () -> Bool,
+    probe: ((Node) throws -> Void)? = nil) throws -> Int? {
+    guard let old = applied else { throw POSIXError(.ENOENT) }
+    let manual = next.nodes.first { $0.tag == next.route }
+    guard manual != nil || (next.automatic != nil && next.route == "block") else {
+      throw POSIXError(.EINVAL)
+    }
+    if let manual {
+      guard authorized(), deadline > Date() else { throw POSIXError(.ETIMEDOUT) }
+      if let probe { try probe(manual) }
+      else { _ = try ExitCheck.probe(manual, engine: engine, existing: bridges[manual.id]) }
+    }
+    let proxy = try manual.map { _ in ExitCheck.Proxy(port: try ExitCheck.temporaryPort()) }
+    guard authorized(), Date() < deadline, replace(with: next, probe: proxy) else {
+      throw POSIXError(.EIO)
+    }
+    do {
+      var latency: Int?
+      if let proxy, let manual {
+        guard let pid = child?.pid, ExitCheck.listening(pid: pid, port: proxy.port) else {
+          throw POSIXError(.ECONNREFUSED)
+        }
+        let start = DispatchTime.now().uptimeNanoseconds
+        if let probe { try probe(manual) }
+        else { _ = try ExitCheck.request(proxy, seconds: deadline.timeIntervalSinceNow) }
+        latency = Int((DispatchTime.now().uptimeNanoseconds - start) / 1_000_000)
+      }
+      guard authorized(), Date() < deadline, child?.alive == true else { throw POSIXError(.ETIMEDOUT) }
+      try ServiceStore.write(JSONEncoder().encode(next), to: store.active)
+      gateway = next
+      health = nil
+      state.accepted = UUID()
+      publish()
+      return latency
+    } catch {
+      if !replace(with: old) {
+        stopEngine()
+        applied = old
+        retry = Date().addingTimeInterval(5)
+        publish()
+      }
+      throw error
     }
   }
 

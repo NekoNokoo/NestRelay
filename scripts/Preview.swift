@@ -47,6 +47,10 @@ import SwiftUI
       precondition(pick.selectedSegment == segment && pick.window === w)
       precondition(h.bounds.contains(pick.convert(pick.bounds, to: h)))
     }
+    click(25, height - 76)
+    precondition(model.page == .mobile)
+    click(25, height - 38)
+    precondition(model.page == .settings)
     click(25, 56)
     precondition(model.page == .overview)
     print("Navigation OK", Int(width), Int(height))

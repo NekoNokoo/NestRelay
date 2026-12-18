@@ -12,8 +12,10 @@
 		07359263E4671738504479EB /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C4EC1967E6FED40EB418302 /* Preferences.swift */; };
 		0886B7D91476AA2E9CAF882B /* Amnezia.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACDA97937E6E6B158EF28C1 /* Amnezia.swift */; };
 		0AB0A1AC75F62B88309B7724 /* DeployView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30AD9A400A9FFB1201F68663 /* DeployView.swift */; };
+		0C48869972E039FEAF737F88 /* MobileController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6850C8080E90AED28B5F1E /* MobileController.swift */; };
 		10962BFB74D4F8336064C0A8 /* Hysteria.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01958B04505CB938B51826EE /* Hysteria.swift */; };
 		10C385C6BA240D904AA33BAA /* ExitCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = D48F15CA0728A62ECEED461D /* ExitCheck.swift */; };
+		137A995A9C0FDEC39C05F9E3 /* MobileAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE935954E3494D42FB117385 /* MobileAPI.swift */; };
 		13CFB6C99677E4173CD4C41A /* Deployment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56388D30C54D9AB6EEAAAAE9 /* Deployment.swift */; };
 		215F78898EF9FE00D4013911 /* Relay.icns in Resources */ = {isa = PBXBuildFile; fileRef = E66AB4C25DFC4790A2620237 /* Relay.icns */; };
 		2283ADD5EE2E27B0C7C11D9C /* Regional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC228196E263BA02AE96EF7 /* Regional.swift */; };
@@ -24,11 +26,13 @@
 		2DA94BA91368830EF4F5842A /* VPSMaintenance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9B47832D2EE81E36FA0B56 /* VPSMaintenance.swift */; };
 		311D783EF03C0047DE36A547 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12AE753E779DA2E7CBB23BF1 /* Diagnostics.swift */; };
 		327AB02E2991C12FC1C51397 /* Import.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D66F19EB7B5B434B2244D1B /* Import.swift */; };
+		3F3DF3F8127AC5FDBA3658CA /* MobileTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD9241CDF97F26DD98616E4 /* MobileTransport.swift */; };
 		42FF484D8EA9E3CE0C0D7F27 /* Traffic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 58F6E5ADAE1CA1E59E14316B /* Traffic.swift */; };
 		43CB82DA978BC9213705C089 /* Regional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DC228196E263BA02AE96EF7 /* Regional.swift */; };
 		4ADD88E494BBBE2BB5E270E1 /* OFL-JetBrainsMono.txt in Resources */ = {isa = PBXBuildFile; fileRef = 00F4183FD0583DF9838BAAE1 /* OFL-JetBrainsMono.txt */; };
 		4BF20B7FD21E9740A072E69B /* RoutesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8D3DF940B5D81B36A65538F /* RoutesView.swift */; };
 		526563C8D4C95C8855FCF783 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12AE753E779DA2E7CBB23BF1 /* Diagnostics.swift */; };
+		589B58DA346BFD054948DC48 /* Mobile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ADAB3A6FDA8DF2550A85EF9 /* Mobile.swift */; };
 		5A8E779C618FDF5A3589F535 /* Go-Stdlib-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = 95DFEF7A5C0C9222D88B8CB9 /* Go-Stdlib-LICENSE.txt */; };
 		5BADC25EFFE3EE4D7C06893D /* OFL-Manrope.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A8801DA4991FA2F7AAC8DAC /* OFL-Manrope.txt */; };
 		5C555A9FA0F95CBBA377085A /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF552280D300BD66CE4B3FAB /* main.swift */; };
@@ -37,12 +41,15 @@
 		67162D1CFFA46236D33CB7E5 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B293EB1004F3D9C0E26281D7 /* main.swift */; };
 		677B9C5166FEC6859E376D7B /* Control.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5AA14A6C7D6910269D3049F /* Control.swift */; };
 		77E65D7C83A38D9357E9C7C6 /* Automatic.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4722B2E3701E0A309C60317 /* Automatic.swift */; };
+		793D74C69DE8261177C95B24 /* Mobile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0ADAB3A6FDA8DF2550A85EF9 /* Mobile.swift */; };
 		7FC9DE64A9313D8CE3BBE7C8 /* RegionalExtended.txt in Resources */ = {isa = PBXBuildFile; fileRef = 5B5FCDE70BAFF2F12FFCCBD8 /* RegionalExtended.txt */; };
 		84D9AFB87A873F5BF4F9FE5E /* Go-Licenses.txt in Resources */ = {isa = PBXBuildFile; fileRef = C40D5112D0163E7603D0350D /* Go-Licenses.txt */; };
 		91A94643BAE2B05038D904A6 /* Failover.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701657D20BB0FF454788D5FE /* Failover.swift */; };
 		926E8A6BEC7B9B33A6489487 /* Deployment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56388D30C54D9AB6EEAAAAE9 /* Deployment.swift */; };
 		92CBE3C76EC4F32BE576F703 /* Automatic.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4722B2E3701E0A309C60317 /* Automatic.swift */; };
+		93256F9F73BED4DB58E1FC1C /* MobileController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E6850C8080E90AED28B5F1E /* MobileController.swift */; };
 		93F8C96FEDD285E13E1DDE6B /* ExitCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = D48F15CA0728A62ECEED461D /* ExitCheck.swift */; };
+		97319B515219F05AD4331A36 /* MobileWeb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6584A24273A867DF310505E6 /* MobileWeb.swift */; };
 		9E05FE8BDAB4814DAA5C1E1D /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC989923AE3CC2A4E8111C18 /* Model.swift */; };
 		A1D3BD789C36AB9F3FAB6233 /* AWGBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDF16C5DE6A42749DFEDA72A /* AWGBridge.swift */; };
 		A926F1903AD292BA4187F3C8 /* SSH.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F43D1BDDDEBE309338C3E92 /* SSH.swift */; };
@@ -54,6 +61,8 @@
 		BF457EDA0551B8415C7FA93E /* Amnezia.swift in Sources */ = {isa = PBXBuildFile; fileRef = EACDA97937E6E6B158EF28C1 /* Amnezia.swift */; };
 		C5E103C6E712FFD4330D6883 /* JetBrainsMono-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 46F96FFE14670B56C1CC9FAA /* JetBrainsMono-Variable.ttf */; };
 		C6173E51476BA6B08AA9032B /* Design.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DCAC48FFC765AF39B87AD70 /* Design.swift */; };
+		C70D9C68F5480320AE9506D3 /* MobileTransport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FD9241CDF97F26DD98616E4 /* MobileTransport.swift */; };
+		C8254448302F8F728D233A4D /* MobileAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE935954E3494D42FB117385 /* MobileAPI.swift */; };
 		C9B57439DCFC87CD730B7583 /* TrafficView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC3F353A0F552570BC242A60 /* TrafficView.swift */; };
 		CC08E33586BFFBB8874EAD00 /* RoutePreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B64206665E6C9CB9D46F05F /* RoutePreview.swift */; };
 		CD3C2F9B55784EDF877C83E8 /* Model.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC989923AE3CC2A4E8111C18 /* Model.swift */; };
@@ -66,7 +75,9 @@
 		EB3AA490FABC313C3FE1A63B /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 833C9A2E0F45DD6A53540FAD /* Config.swift */; };
 		EDEE904BFE82410A8E017277 /* VPSMaintenance.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A9B47832D2EE81E36FA0B56 /* VPSMaintenance.swift */; };
 		F23ED75AD08BBCFA436174AD /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = 833C9A2E0F45DD6A53540FAD /* Config.swift */; };
+		F3C88655FA1AE555B6AB3343 /* MobileSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79C925880142D6DEC6EA181B /* MobileSettings.swift */; };
 		FA5BC35E86B02EE16BF8D0B9 /* RegionalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED4BA0F6F4C3890E7559C31 /* RegionalView.swift */; };
+		FF972959FE72C869D20572CE /* MobileWeb.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6584A24273A867DF310505E6 /* MobileWeb.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -90,9 +101,11 @@
 		00F4183FD0583DF9838BAAE1 /* OFL-JetBrainsMono.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-JetBrainsMono.txt"; sourceTree = "<group>"; };
 		01958B04505CB938B51826EE /* Hysteria.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Hysteria.swift; sourceTree = "<group>"; };
 		05283BB04CB4C42AA16EA98B /* RegionalBasic.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = RegionalBasic.txt; sourceTree = "<group>"; };
+		0ADAB3A6FDA8DF2550A85EF9 /* Mobile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mobile.swift; sourceTree = "<group>"; };
 		0B5DC9E660F4B9E810DBD6B3 /* RelayService */ = {isa = PBXFileReference; includeInIndex = 0; path = RelayService; sourceTree = BUILT_PRODUCTS_DIR; };
 		109ED4468BA8B6819D27F40F /* Nodes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Nodes.swift; sourceTree = "<group>"; };
 		12AE753E779DA2E7CBB23BF1 /* Diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
+		1FD9241CDF97F26DD98616E4 /* MobileTransport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileTransport.swift; sourceTree = "<group>"; };
 		2D8B3719ADBD2727B7F6E178 /* Language.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Language.swift; sourceTree = "<group>"; };
 		2DCAC48FFC765AF39B87AD70 /* Design.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Design.swift; sourceTree = "<group>"; };
 		30AD9A400A9FFB1201F68663 /* DeployView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeployView.swift; sourceTree = "<group>"; };
@@ -106,8 +119,10 @@
 		58F6E5ADAE1CA1E59E14316B /* Traffic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Traffic.swift; sourceTree = "<group>"; };
 		5B5FCDE70BAFF2F12FFCCBD8 /* RegionalExtended.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = RegionalExtended.txt; sourceTree = "<group>"; };
 		5EA347417A7062C8857A701E /* Backup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Backup.swift; sourceTree = "<group>"; };
+		6584A24273A867DF310505E6 /* MobileWeb.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileWeb.swift; sourceTree = "<group>"; };
 		701657D20BB0FF454788D5FE /* Failover.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Failover.swift; sourceTree = "<group>"; };
 		74E8C2EA57140CE23DB419AB /* RelayApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelayApp.swift; sourceTree = "<group>"; };
+		79C925880142D6DEC6EA181B /* MobileSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileSettings.swift; sourceTree = "<group>"; };
 		7A8801DA4991FA2F7AAC8DAC /* OFL-Manrope.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "OFL-Manrope.txt"; sourceTree = "<group>"; };
 		7D66F19EB7B5B434B2244D1B /* Import.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Import.swift; sourceTree = "<group>"; };
 		816A3BC2493BDD3E217B02C6 /* ExitMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExitMode.swift; sourceTree = "<group>"; };
@@ -115,11 +130,13 @@
 		95DFEF7A5C0C9222D88B8CB9 /* Go-Stdlib-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Go-Stdlib-LICENSE.txt"; sourceTree = "<group>"; };
 		9ADE1544D3201EB9AFD3C32E /* Overview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Overview.swift; sourceTree = "<group>"; };
 		9B64206665E6C9CB9D46F05F /* RoutePreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutePreview.swift; sourceTree = "<group>"; };
+		9E6850C8080E90AED28B5F1E /* MobileController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileController.swift; sourceTree = "<group>"; };
 		9ED4BA0F6F4C3890E7559C31 /* RegionalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegionalView.swift; sourceTree = "<group>"; };
 		A4722B2E3701E0A309C60317 /* Automatic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Automatic.swift; sourceTree = "<group>"; };
 		A8D3DF940B5D81B36A65538F /* RoutesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoutesView.swift; sourceTree = "<group>"; };
 		B2640FB004F58617990C7498 /* Relay.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Relay.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B293EB1004F3D9C0E26281D7 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		BE935954E3494D42FB117385 /* MobileAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MobileAPI.swift; sourceTree = "<group>"; };
 		C0D8EBFF2FE3DD225754ECB3 /* Clients.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clients.swift; sourceTree = "<group>"; };
 		C40D5112D0163E7603D0350D /* Go-Licenses.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "Go-Licenses.txt"; sourceTree = "<group>"; };
 		C64C6F3CE0D32208352D231D /* Manrope-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Variable.ttf"; sourceTree = "<group>"; };
@@ -153,6 +170,7 @@
 				30AD9A400A9FFB1201F68663 /* DeployView.swift */,
 				2DCAC48FFC765AF39B87AD70 /* Design.swift */,
 				816A3BC2493BDD3E217B02C6 /* ExitMode.swift */,
+				79C925880142D6DEC6EA181B /* MobileSettings.swift */,
 				109ED4468BA8B6819D27F40F /* Nodes.swift */,
 				9ADE1544D3201EB9AFD3C32E /* Overview.swift */,
 				3C4EC1967E6FED40EB418302 /* Preferences.swift */,
@@ -188,6 +206,11 @@
 				01958B04505CB938B51826EE /* Hysteria.swift */,
 				7D66F19EB7B5B434B2244D1B /* Import.swift */,
 				2D8B3719ADBD2727B7F6E178 /* Language.swift */,
+				0ADAB3A6FDA8DF2550A85EF9 /* Mobile.swift */,
+				BE935954E3494D42FB117385 /* MobileAPI.swift */,
+				9E6850C8080E90AED28B5F1E /* MobileController.swift */,
+				1FD9241CDF97F26DD98616E4 /* MobileTransport.swift */,
+				6584A24273A867DF310505E6 /* MobileWeb.swift */,
 				DC989923AE3CC2A4E8111C18 /* Model.swift */,
 				3DC228196E263BA02AE96EF7 /* Regional.swift */,
 				9B64206665E6C9CB9D46F05F /* RoutePreview.swift */,
@@ -403,6 +426,11 @@
 				10962BFB74D4F8336064C0A8 /* Hysteria.swift in Sources */,
 				327AB02E2991C12FC1C51397 /* Import.swift in Sources */,
 				28F2FF43994171B03FDE4361 /* Language.swift in Sources */,
+				793D74C69DE8261177C95B24 /* Mobile.swift in Sources */,
+				137A995A9C0FDEC39C05F9E3 /* MobileAPI.swift in Sources */,
+				0C48869972E039FEAF737F88 /* MobileController.swift in Sources */,
+				C70D9C68F5480320AE9506D3 /* MobileTransport.swift in Sources */,
+				97319B515219F05AD4331A36 /* MobileWeb.swift in Sources */,
 				CD3C2F9B55784EDF877C83E8 /* Model.swift in Sources */,
 				43CB82DA978BC9213705C089 /* Regional.swift in Sources */,
 				DFB2FF8709B47157D2368C18 /* RoutePreview.swift in Sources */,
@@ -442,6 +470,12 @@
 				62FB863563657E54DB160AFA /* Hysteria.swift in Sources */,
 				E72F6517C050AFBBA50B89DB /* Import.swift in Sources */,
 				2364204A672B4F27F9F3D240 /* Language.swift in Sources */,
+				589B58DA346BFD054948DC48 /* Mobile.swift in Sources */,
+				C8254448302F8F728D233A4D /* MobileAPI.swift in Sources */,
+				93256F9F73BED4DB58E1FC1C /* MobileController.swift in Sources */,
+				F3C88655FA1AE555B6AB3343 /* MobileSettings.swift in Sources */,
+				3F3DF3F8127AC5FDBA3658CA /* MobileTransport.swift in Sources */,
+				FF972959FE72C869D20572CE /* MobileWeb.swift in Sources */,
 				9E05FE8BDAB4814DAA5C1E1D /* Model.swift in Sources */,
 				D215D1F7472C9C05DD325F51 /* Nodes.swift in Sources */,
 				DD18E54C9DD33D8D0EBF1F2C /* Overview.swift in Sources */,
@@ -511,7 +545,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = NO;
@@ -533,7 +567,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.5.0;
+				MARKETING_VERSION = 0.6.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -595,7 +629,7 @@
 				CODE_SIGN_IDENTITY = "-";
 				CODE_SIGN_STYLE = Manual;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 7;
+				CURRENT_PROJECT_VERSION = 8;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				DEVELOPMENT_TEAM = "";
 				ENABLE_APP_SANDBOX = NO;
@@ -611,7 +645,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				MARKETING_VERSION = 0.5.0;
+				MARKETING_VERSION = 0.6.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
