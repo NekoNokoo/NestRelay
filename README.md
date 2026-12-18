@@ -4,6 +4,10 @@
 
 **0.5.0-beta.1 · Apple Silicon · macOS 14+ · [MIT](LICENSE)**
 
+**[Скачать Nest Relay для Mac · DMG, 22 МБ](https://github.com/NekoNokoo/NestRelay/releases/download/v0.5.0-beta.1/NestRelay-0.5.0-beta.1-arm64.dmg)** · [Релиз и SHA-256](https://github.com/NekoNokoo/NestRelay/releases/tag/v0.5.0-beta.1)
+
+Откройте образ, перетащите Relay.app в Applications («Программы»), извлеките DMG и запустите Nest Relay из «Программ». Бета-версия подписана локально, без Developer ID и нотариализации Apple. Если macOS блокирует запуск, используйте [сборку из исходников](#установка-и-обновление).
+
 Телефон подключается к домашнему Mac по одному профилю. Для обычного трафика Mac выбирает выход через VPS. Для сайтов из списка исключений можно разрешить выход через сеть самого Mac. При смене VPS профиль на телефоне остаётся прежним.
 
 ![Выбор выхода в тёмной теме на тестовых данных](docs/screenshots/overview.png)
